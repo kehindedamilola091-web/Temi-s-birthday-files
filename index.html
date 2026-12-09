@@ -32,6 +32,7 @@ h1{font-size:clamp(42px,7vw,76px);font-weight:400;line-height:.98;margin:20px 0}
 .video-card{background:#fffaf4;border:1px solid var(--line);padding:10px}
 video{width:100%;display:block;background:#17191d;max-height:360px}.video-card p{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .audio-card{max-width:650px;background:#fffaf4;border:1px solid var(--line);padding:28px}
+.surprise-card{max-width:760px;margin:0 auto;background:#fffaf4;border:1px solid var(--line);padding:clamp(18px,4vw,34px);text-align:center}.surprise-card p{font:14px Arial,sans-serif;line-height:1.7;color:var(--muted)}.surprise-card video{max-height:620px;margin-top:20px}.surprise-kicker{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
 audio{width:100%}.note{font:12px Arial,sans-serif;color:#81786e;line-height:1.6}
 #gate{position:fixed;inset:0;z-index:10;background:#171d23;display:flex;align-items:center;justify-content:center;padding:24px;color:white}
 .gatebox{width:min(390px,100%);text-align:center}.gatebox h2{font-size:36px;font-weight:400}.gatebox p{color:#c8c1b9;font:13px Arial,sans-serif;line-height:1.6}
@@ -46,12 +47,13 @@ audio{width:100%}.note{font:12px Arial,sans-serif;color:#81786e;line-height:1.6}
 <header class="top"><span>A little archive</span><span>Made with love · For Temi</span></header>
 <main id="home">
 <section class="hero"><div class="hero-copy"><div class="eyebrow">A birthday archive for Temi</div><h1>For my<br>human teddy.</h1><p>A little collection of words, pictures, memories and moments worth keeping.</p></div></section>
-<div class="section-head"><h2>Inside this little world</h2><span>Four keepsakes</span></div>
+<div class="section-head"><h2>Inside this little world</h2><span>Five keepsakes</span></div>
 <div class="grid">
 <button class="tile" onclick="show('letter')"><img src="assets/cover-letter.jpg" alt="A letter and rose"><div class="tile-copy"><small>01 · Words from the heart</small><h3>A Letter to My Human Teddy</h3><p>A few things I wanted you to know.</p></div></button>
 <button class="tile" onclick="show('pictures')"><img src="assets/cover-pictures.jpg" alt="Printed photographs"><div class="tile-copy"><small>02 · Little snapshots</small><h3>Pictures</h3><p>Moments captured and kept.</p></div></button>
 <button class="tile" onclick="show('memories')"><img src="assets/cover-memories.jpg" alt="A camera at sunset"><div class="tile-copy"><small>03 · Press play</small><h3>Video Memories</h3><p>Six little pieces of time.</p></div></button>
 <button class="tile" onclick="show('audio')"><img src="assets/cover-audio.jpg" alt="Headphones and audio recorder"><div class="tile-copy"><small>04 · A voice note</small><h3>Hear Me Out</h3><p>Because some things are better heard.</p></div></button>
+<button class="tile" onclick="show('surprise')"><img src="assets/cover-memories.jpg" alt="A little surprise"><div class="tile-copy"><small>05 · One last surprise</small><h3>A Message From Your Roommates</h3><p>A few familiar faces, all here for you.</p></div></button>
 </div><div class="footer">A LITTLE SOMETHING TO REMEMBER · TEMI</div>
 </main>
 <section id="letter" class="view"><button class="back" onclick="home()">← Back to the archive</button><h2>A Letter to My Human Teddy</h2><article class="letter">TO MY HUMAN TEDDY ❤️
@@ -93,6 +95,7 @@ My human teddy ❤️</article></section>
 <section id="pictures" class="view"><button class="back" onclick="home()">← Back to the archive</button><h2>Pictures</h2><p class="note">A few snapshots of you, kept just as they are.</p><div class="gallery" id="photo-gallery"><img src="assets/photo-01.jpg" alt="Temi photo 1" loading="lazy"><img src="assets/photo-02.jpg" alt="Temi photo 2" loading="lazy"><img src="assets/photo-03.jpg" alt="Temi photo 3" loading="lazy"></div></section>
 <section id="memories" class="view"><button class="back" onclick="home()">← Back to the archive</button><h2>Video Memories</h2><div class="video-grid" id="video-grid"></div></section>
 <section id="audio" class="view"><button class="back" onclick="home()">← Back to the archive</button><h2>Hear Me Out</h2><div class="audio-card"><p>A little message, just for you.</p><audio controls preload="metadata" src="assets/voice-note.m4a"></audio></div></section>
+<section id="surprise" class="view"><button class="back" onclick="home()">← Back to the archive</button><div class="surprise-card"><div class="surprise-kicker">One last surprise · Just for you</div><h2>A Message From Your Roommates ❤️</h2><p>Different moments, familiar faces, and lots of love gathered together just to celebrate you. Press play when you're ready.</p><video controls preload="metadata" playsinline src="assets/roommates-surprise.mp4">Your browser does not support HTML video.</video><p>Happy birthday, Temi. You are loved!</p></div></section>
 </div>
 <script>
 const PASSWORD="Immanuel";
